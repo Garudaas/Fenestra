@@ -12,13 +12,21 @@ export interface AppVersionData extends VersionEntry {
 }
 
 export const APP_VERSION_INFO: AppVersionData = {
-  "version": "V3.01",
-  "timestamp": "28 Nov 2026, 07:27 PM IST",
-  "formatted": "V3.01, 28 Nov 2026, 07:27 PM IST",
+  "version": "V3.02",
+  "timestamp": "29 Nov 2026, 08:22 AM IST",
+  "formatted": "V3.02, 29 Nov 2026, 08:22 AM IST",
   "type": "minor",
-  "summary": "Minor technical update (Fix missing newline at end of CalendarTab.tsx)",
+  "summary": "Minor general update (Login and registration screen updated)",
   "requiresReinstall": false,
   "history": [
+    {
+      "version": "V3.02",
+      "timestamp": "29 Nov 2026, 08:22 AM IST",
+      "formatted": "V3.02, 29 Nov 2026, 08:22 AM IST",
+      "type": "minor",
+      "summary": "Minor general update (Login and registration screen updated)",
+      "requiresReinstall": false
+    },
     {
       "version": "V3.01",
       "timestamp": "28 Nov 2026, 07:27 PM IST",
@@ -209,14 +217,6 @@ export const APP_VERSION_INFO: AppVersionData = {
       "formatted": "V2.78, 25 Nov 2026, 05:41 AM IST",
       "type": "minor",
       "summary": "Minor general update (Remove commented-out state variable descriptions)",
-      "requiresReinstall": false
-    },
-    {
-      "version": "V2.77",
-      "timestamp": "25 Nov 2026, 05:07 AM IST",
-      "formatted": "V2.77, 25 Nov 2026, 05:07 AM IST",
-      "type": "minor",
-      "summary": "Minor technical update (Fix import statement for Label component)",
       "requiresReinstall": false
     }
   ]
